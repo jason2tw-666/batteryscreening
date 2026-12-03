@@ -13,7 +13,7 @@ namespace 電池篩選器
         //電池開封日
         public DateTime OpenDate { get; set; }
         //電池放電時間
-        public double DischargeMinutes { get; set; }
+        public TimeSpan DischargeTime { get; set; }
         //電池容量
         public double CapacityMah { get; set; }
         //電池內阻
